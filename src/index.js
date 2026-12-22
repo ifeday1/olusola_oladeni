@@ -17,6 +17,18 @@ const activeLabelStyles = {
 };
 
 export const theme = extendTheme({
+	fonts: {
+		heading: `Archivo, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif`,
+		body: `Lexend, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif`,
+	},
+	styles: {
+		global: {
+			body: {
+				bg: "#0D0D0D",
+				color: "#FFFFFF",
+			},
+		},
+	},
 	components: {
 		Form: {
 			variants: {
@@ -35,7 +47,7 @@ export const theme = extendTheme({
 							left: 0,
 							zIndex: 2,
 							position: "absolute",
-							backgroundColor: "white",
+							backgroundColor: "#FFFFFF",
 							pointerEvents: "none",
 							mx: 3,
 							px: 4,

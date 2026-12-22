@@ -1,6 +1,7 @@
 import React from "react";
 import { Text } from "@chakra-ui/react";
 import Navbar from "../components/Navbar";
+import ArticleExtras from "../components/ArticleExtras";
 import WhatsappChat from "../components/Whatsapp/Index";
 import Footer from "../components/Footer/Footer";
 
@@ -8,11 +9,8 @@ const Basic = () => {
   return (
     <>
       <Navbar />
-      <Text
-        margin={{ base: "20px", md: "200px" }}
-        pt={{ base: "90px", md: "0px" }}
-      >
-        <Text fontWeight="bold" fontSize="20px">
+      <Text as="article" className="article-prose">
+        <Text as="h1" className="article-title">
           BASIC THINGS CHRISTIAN SINGLES SHOULD NOT DO{" "}
         </Text>
         <Text fontStyle="italic">
@@ -177,6 +175,7 @@ const Basic = () => {
         Foundation. The Complete Christian Dictionary for Home and School.
       </Text>
 
+      <ArticleExtras />
       <WhatsappChat />
       <Footer />
     </>

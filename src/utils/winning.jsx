@@ -1,6 +1,7 @@
 import React from 'react';
 import { Text } from '@chakra-ui/react';
 import Navbar from '../components/Navbar';
+import ArticleExtras from "../components/ArticleExtras";
 import WhatsappChat from '../components/Whatsapp/Index';
 import Footer from '../components/Footer/Footer';
 
@@ -8,18 +9,15 @@ const Winning = () => {
   return (
     <>
       <Navbar />
-      <Text
-        margin={{ base: '20px', md: '200px' }}
-        pt={{ base: '90px', md: '0px' }}
-      >
-        <Text fontWeight='bold' fontSize='20px'>
+      <Text as="article" className="article-prose">
+        <Text as="h1" className="article-title">
           THE WINNING SINGLES
         </Text>
         “Therefore, I will take my corn when it ripens, and my new wine when it
         is ready. I will take back my wool and my linen, intended to cover her
         naked body. So, now I will expose her lewdness before the eyes of her
         lover; no one will take her out of my hands” (Hosea 2:9-10).
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           Introduction
         </Text>
         No battle no title. No one can be a winner without being involved in a
@@ -31,30 +29,30 @@ const Winning = () => {
         create in all singles the winning mind-sets and mentality. Let us
         understand the key two concepts, the theological meaning of the Hosea
         2:9-10, the nature of singles battle, the winning strategies,
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           Conceptual Meaning of Key Words
         </Text>
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           Singles:
         </Text>
         The word “singles” describes a teenager, an adolescent, youths (male and
         female) who is yet to get married. Some of these singles are engaged
         while some are unengaged.
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           Winning:
         </Text>
         The word “winning” is from the verb win. To win is to be a winner in a
         contest or competition. To be victorious or to attain success or reach a
         desired goal. The word “winning” therefore means succeeding with great
         difficulty.
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           Winning singles:
         </Text>
         Winning singles explains teenagers, adolescents and youths (males and
         females) who are yet to get married; winning the battle between the
         Spirit and flesh, reaching their desired goals. This desired goal may be
         spiritual, academics, physical, social, etc.
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           Understanding Hosea 2:9-10.
         </Text>
         The scripture says, “Therefore, I will take my corn when it ripens, and
@@ -72,10 +70,10 @@ const Winning = () => {
         made known as the true source of those blessing; and by exposing the
         filthiness of Israel being an unfaithful wife to God, her husband (Hosea
         2:9-10).
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           The Nature of the Battle Singles do Face
         </Text>
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           The battle in relation to Idolatry:
         </Text>
         Idolatry means the worship of other god in place of the living God. The
@@ -88,7 +86,7 @@ const Winning = () => {
         living God but people could find time for worldly things. Some singles,
         who are mostly youths, are vulnerable in this matter because they are at
         the phase of life where they are struggling to make wealth.
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           The battle in relation to Unfaithfulness:
         </Text>
         Looking at it from husband and wife relationship, the Israelites became
@@ -100,7 +98,7 @@ const Winning = () => {
         another sister? Why should a sister who is pledged to a brother become
         pregnant for another brother? The issue of unfaithfulness is a serious
         battle among singles, even Christian singles.
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           The battle in relation to Immorality:
         </Text>
         The case of immorality is a big issue. Some of our singles victorious
@@ -121,7 +119,7 @@ const Winning = () => {
         browse do go there to watch nudity on the internet. All these activities
         can trigger sexual urge and can motivate the victims to engage in sexual
         sins such as masturbation, rape, etc.
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           The battle in relation to Hedonism:
         </Text>
         The word “hedonism” is a philosophical parlance. Hedonism is a principle
@@ -132,10 +130,10 @@ const Winning = () => {
         development, creativity and innovation among others. Due to hedonism,
         some are not up and doing in what they do and so they perform less than
         expected. They are tails instead of being heads.
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           Singles and Winning Strategies
         </Text>
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           Put God first:
         </Text>
         “But seek first his kingdom of God and his righteousness, and all these
@@ -157,7 +155,7 @@ const Winning = () => {
         rightful place in your life. The living God is the source of blessings.
         Serve the Lord with all your strength, soul, spirit and body. Worship
         him with everything he has blessed you with.
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           Don’t love money at the expense of your love for Christ.
         </Text>
         Flee the Love of Money: “6:5 and constant friction between men of
@@ -182,7 +180,7 @@ const Winning = () => {
         Lord of lords, 6:16 who alone is immortal and who lives in
         unapproachable light, whom no one has seen or can see. To him be honor
         and might forever. Amen” (1 Timothy 6: 5-15).
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           Flee from Sexual Immorality:
         </Text>
         6:16 Do you not know that he who unites himself with a prostitute is one
@@ -198,7 +196,7 @@ const Winning = () => {
         improper for God’s holy people (Ephesians 5:3). Live above pornography,
         watching of blue film, nude and nudity and all associated form of
         impurity.
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           Top Your Mates:
         </Text>
         You have to “Top” your mates. What does it mean therefore to “top” your
@@ -229,7 +227,7 @@ const Winning = () => {
         pass that examination, etc. Nehemiah disregarded all the plans of
         Sabbalant and Tobia and he was able to build the wall of Jerusalem. This
         remains a record breaking project in history.
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           Conclusion
         </Text>
         Are you a willing single or a losing single? Let me remind you that you
@@ -251,6 +249,7 @@ const Winning = () => {
         lover; no one will take her out of my hands” (Hosea 2:9-10). May you
         never be blotted out of the book of life.
       </Text>
+      <ArticleExtras />
       <WhatsappChat />
       <Footer />
     </>

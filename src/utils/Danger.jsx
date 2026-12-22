@@ -1,6 +1,7 @@
 import React from 'react';
 import { Text } from '@chakra-ui/react';
 import Navbar from '../components/Navbar';
+import ArticleExtras from "../components/ArticleExtras";
 import WhatsappChat from '../components/Whatsapp/Index';
 import Footer from '../components/Footer/Footer';
 
@@ -8,14 +9,11 @@ const Danger = () => {
   return (
     <>
       <Navbar />
-      <Text
-        margin={{ base: '20px', md: '200px' }}
-        pt={{ base: '90px', md: '0px' }}
-      >
-        <Text fontWeight='bold' fontSize='20px'>
+      <Text as="article" className="article-prose">
+        <Text as="h1" className="article-title">
           THE DANGER OF MAKING COVENANT
         </Text>
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           Introduction
         </Text>
         Covenant making is as old as man. From generation to generation, people
@@ -43,29 +41,29 @@ const Danger = () => {
         why singles make covenant, ways of making covenant, positive effects of
         making covenant, negative effects of making covenant, lessons singles
         should learn and conclusion.
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           Understanding the Key Concepts
         </Text>
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           a. Power:
         </Text>
         Synonyms to the word “power” are force, strength and authority. Power,
         therefore, explains the ability to act effectively.
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           b. Covenant:
         </Text>
         Synonyms to the word “covenant” are vow, oath and pledge. The word
         covenant describes a formal, binding agreement between two or more
         people or groups. For example a covenant could be between a man and a
         woman, a lady and a guy who pledged to marry each other in future
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           c.Danger:
         </Text>
         The word “danger” describes “the condition of being susceptible to harm
         or injury”. It also explains “a venture undertaken without regard to
         possible loss or injury”.
         <br></br>
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           Reasons Why Some Singles Make Covenant
         </Text>
         - It is obvious that people, especially singles, covenanted for several
@@ -77,31 +75,31 @@ const Danger = () => {
         covenant in order to establish faithfulness.<br></br>- Some singles make
         covenant in order to sustain their bond
         <br></br>
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           Types of Covenant
         </Text>
         The main two types of covenant I have identified are:
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           a. Direct Covenant:
         </Text>
         This describes the covenant two friends or a man and a woman made
         between themselves.
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           b. Indirect Covenant:
         </Text>
         This explained the covenant someone or somebody’s parents made on his or
         her behalf. The person was not directly involved. Such a covenant can
         also be made on behalf of a community of people. Hannah vowed on behalf
         of Samuel (1Samuel 1:10 -11).
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           Ways of Making Covenant
         </Text>
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           Some of the ways people make or enter into covenant are:
         </Text>
         <Text>
           <Text>
-            <Text fontWeight='bold' fontSize='15px'>
+            <Text as="h2" className="article-h">
               Covenant by spoken word:
             </Text>
             Hannah made her vow at Shiloh through a spoken word. We have singles
@@ -125,7 +123,7 @@ const Danger = () => {
             man. Mysteriously, the girl continued to love the spirit guy.
           </Text>
           <Text>
-            <Text fontWeight='bold' fontSize='15px'>
+            <Text as="h2" className="article-h">
               Covenant by Blood:
             </Text>
             There are two covenants in the New Testament of the Holy bible. The
@@ -142,7 +140,7 @@ const Danger = () => {
           </Text>
           <Text>
             <Text>
-              <Text fontWeight='bold' fontSize='15px'>
+              <Text as="h2" className="article-h">
                 Covenant by Sexual Intercourse:
               </Text>
               This also involves blood indirectly. Sexual intercourse usually
@@ -178,7 +176,7 @@ const Danger = () => {
                 she said, “people see me as a married woman”
               </Text>
               <Text>
-                <Text fontWeight='bold' fontSize='15px'>
+                <Text as="h2" className="article-h">
                   Covenant by Deep Kissing:
                 </Text>
                 This is a form of covenant too. It indirectly involves blood
@@ -189,7 +187,7 @@ const Danger = () => {
                 because a word carelessly spoken in the name of love may turn
                 against somebody in future.
               </Text>
-              <Text fontWeight='bold' fontSize='15px'>
+              <Text as="h2" className="article-h">
                 Positive Effects of Making Covenant
               </Text>
               a. It binds those who made it together<br></br>
@@ -197,7 +195,7 @@ const Danger = () => {
               c. It controls the actions of those who made it.<br></br>
               d. When it is kept, those who enter into a covenant may attain
               their goal(s).<br></br>
-              <Text fontWeight='bold' fontSize='15px'>
+              <Text as="h2" className="article-h">
                 Negative Effects of Making Covenant
               </Text>
               Regardless of the positive effects, the evil consequences of
@@ -214,7 +212,7 @@ const Danger = () => {
               d. Most covenants made is irreversible. As such the victim may
               suffer the consequence till death.
               <br></br>
-              <Text fontWeight='bold' fontSize='15px'>
+              <Text as="h2" className="article-h">
                 Lessons Singles Should Learn{' '}
               </Text>
               Singles should bear the lessons below in mind 1. It is not good to
@@ -232,7 +230,7 @@ const Danger = () => {
               They can disappoint at any time. Only god remains faithful
               forever. If there have been cases of betrayers among those who
               covenanted, yours may not be an exception. So, be wise!<br></br>
-              <Text fontWeight='bold' fontSize='15px'>
+              <Text as="h2" className="article-h">
                 Conclusion
               </Text>
               Covenant making seems harmless but its consequences can be
@@ -253,6 +251,7 @@ const Danger = () => {
           </Text>
         </Text>
       </Text>
+      <ArticleExtras />
       <WhatsappChat />
       <Footer />
     </>

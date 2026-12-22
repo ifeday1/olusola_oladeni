@@ -1,4 +1,5 @@
 import React from "react";
+import { MotionConfig } from "framer-motion";
 import { Route, Routes } from "react-router-dom";
 import Home from "./pages/Home";
 import About from "./pages/About";
@@ -7,7 +8,8 @@ import Articles from "./pages/Articles";
 import Media from "./pages/Media";
 import Contact from "./pages/Contact";
 import Feeds from "./pages/Feeds";
-import ArticleDetail from "./components/ArticleDetail";
+import NotFound from "./pages/NotFound";
+import Winning from "./utils/winning";
 import Basic from "./utils/Basic";
 import Patience from "./utils/Patience";
 import Purpose from "./utils/Purpose";
@@ -17,11 +19,13 @@ import Worth from "./utils/Worth";
 import Danger from "./utils/Danger";
 import Leader from "./utils/Leader";
 import Blessed from "./utils/Blessed";
+import Intro from "./components/Intro";
 import Scroll from "./components/Scroll";
 
 function App() {
   return (
-    <div>
+    <MotionConfig reducedMotion="user">
+      <Intro />
       <Scroll/>
       <Routes>
         <Route path="/" element={<Home />} />
@@ -42,10 +46,10 @@ function App() {
 
         <Route path="/leader" element={<Leader />} />
         <Route path="/blessed" element={<Blessed />} />
-        {/* Article Detail Pages - Using new ArticleDetail component */}
-        <Route path="/winning" element={<ArticleDetail />} />
+        <Route path="/winning" element={<Winning />} />
+        <Route path="*" element={<NotFound />} />
       </Routes>
-    </div>
+    </MotionConfig>
   );
 }
 

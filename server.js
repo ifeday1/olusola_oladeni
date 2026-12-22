@@ -3,7 +3,7 @@ const cors = require('cors');
 const nodemailer = require('nodemailer');
 
 const app = express();
-const PORT = process.env.PORT || 5000;
+const PORT = process.env.PORT || 6000;
 
 // Middleware
 app.use(cors());
@@ -14,8 +14,8 @@ const transporter = nodemailer.createTransport({
   service: 'gmail',
   auth: {
     user: process.env.EMAIL_USER || 'oladeni2008@yahoo.com',
-    pass: process.env.EMAIL_PASS || '' // Set this in environment variables
-  }
+    pass: process.env.EMAIL_PASS || '', // Set this in environment variables
+  },
 });
 
 // Contact form endpoint
@@ -25,9 +25,9 @@ app.post('/api/contact', async (req, res) => {
 
     // Validate required fields
     if (!name || !email || !message) {
-      return res.status(400).json({ 
-        success: false, 
-        error: 'Name, email, and message are required' 
+      return res.status(400).json({
+        success: false,
+        error: 'Name, email, and message are required',
       });
     }
 
@@ -44,24 +44,30 @@ app.post('/api/contact', async (req, res) => {
         <p><strong>Subject:</strong> ${subject || 'Not provided'}</p>
         <p><strong>Message:</strong></p>
         <p>${message}</p>
-      `
+      `,
     };
 
     // Send email
     await transporter.sendMail(mailOptions);
 
     // Log the submission
-    console.log('Contact form submission:', { name, email, phone, subject, message });
+    console.log('Contact form submission:', {
+      name,
+      email,
+      phone,
+      subject,
+      message,
+    });
 
-    res.json({ 
-      success: true, 
-      message: 'Your message has been sent successfully!' 
+    res.json({
+      success: true,
+      message: 'Your message has been sent successfully!',
     });
   } catch (error) {
     console.error('Error sending email:', error);
-    res.status(500).json({ 
-      success: false, 
-      error: 'Failed to send message. Please try again later.' 
+    res.status(500).json({
+      success: false,
+      error: 'Failed to send message. Please try again later.',
     });
   }
 });

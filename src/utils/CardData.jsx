@@ -1,7 +1,7 @@
-import Making from '../assets/making.jpg';
-import Preparing from '../assets/prep.jpg';
-import Multiply from '../assets/mutiply.jpg';
-import Without from '../assets/without.jpg';
+import Making from '../assets/web/book-making.webp';
+import Preparing from '../assets/web/book-preparing.webp';
+import Multiply from '../assets/web/book-multiply.webp';
+import Without from '../assets/web/book-without.webp';
 
 import Becoming from '../assets/Becoming.jpg';
 import Marriage from '../assets/Marriage.webp';
@@ -11,7 +11,7 @@ import Power from '../assets/Power.webp';
 import Sex from '../assets/Sex.jpg';
 import Singles from '../assets/Singles.jpg';
 import Soaring from '../assets/Soaring.jpg';
-import Tex from '../assets/Tex.png';
+import Tex from '../assets/web/book-tears.webp';
 
 const cardData = [
   {
@@ -89,7 +89,7 @@ const cardData = [
   {
     id: 9,
     image: Turing,
-    description: 'TURING YOUR LITTLE OIL INTO MULTIPLE OIL',
+    description: 'TURNING YOUR LITTLE OIL INTO MULTIPLE OIL',
     price: '$3.99',
     buttonLabel: 'Buy on Amazon',
     link: 'https://www.amazon.com/TURNING-YOUR-LITTLE-MULTIPLE-WEALTH-ebook/dp/B08YNJS2TX/ref=sr_1_9?keywords=olusola+oladeni&qid=1698085874&sr=8-9',

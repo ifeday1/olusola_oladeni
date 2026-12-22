@@ -1,6 +1,7 @@
 import React from 'react'
 import { Text } from '@chakra-ui/react';
 import Navbar from '../components/Navbar';
+import ArticleExtras from "../components/ArticleExtras";
 import WhatsappChat from '../components/Whatsapp/Index';
 import Footer from '../components/Footer/Footer';
 
@@ -8,11 +9,8 @@ const Leader = () => {
   return (
     <>
       <Navbar />
-      <Text
-        margin={{ base: '20px', md: '200px' }}
-        pt={{ base: '90px', md: '0px' }}
-      >
-        <Text fontWeight='bold' fontSize='20px'>
+      <Text as="article" className="article-prose">
+        <Text as="h1" className="article-title">
           FIVE ‘Ps’ THAT CAN MAKE OR MAR A LEADER
         </Text>
         “Then all the people of Judah took Uzziah, who was sixteen years old,
@@ -62,7 +60,7 @@ const Leader = () => {
         leprosy until the day he died. He lived in a separate house – leprous,
         and excluded from the temple of the Lord. Jotham his son had charge of
         the palace and governed the place of the land” (2 Chronicles 26:16-21).
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           Introduction
         </Text>
         A leader is an imperfect human being going through a process of becoming
@@ -81,7 +79,7 @@ const Leader = () => {
         that can make or mar a leader. The five “Ps” were revealed to me by the
         great teacher, the Holy Spirit as I meditated on 2 Chronicles 26: 16-21.
         They are discussed accordingly thus:
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           PEOPLE
         </Text>
         “Then all the people of Judah took Uzziah, who was sixteen years old,
@@ -116,7 +114,7 @@ const Leader = () => {
         experiences in pastoral leadership has uncovered that people are great
         instruments for leadership achievements if they are properly tutored and
         disciple.
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           POSITION
         </Text>
         “Uzziah was sixteen years old when he became king, and he reigned in
@@ -180,7 +178,7 @@ const Leader = () => {
         Israelites led to division, separation, rebellion and commotion and loss
         of life. No achievements recorded (1 Kings 12:16-24). When God is
         brushed aside people would take their sides.
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           POWER
         </Text>
         “God helped him against the Philistines and against Arabs who lived in
@@ -236,7 +234,7 @@ const Leader = () => {
         given for its sake but it is given to do His work. We should all arise,
         wake up and shake up the world through the work of missions and
         evangelism.
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           POSSESSION
         </Text>
         “…He then rebuilt towns near Ashdod and elsewhere among the Philistines.
@@ -283,10 +281,10 @@ const Leader = () => {
         humble and submit himself or herself to the leadership of the church
         leader. A good example is wealthy Dorcas who used her wealth to help the
         poor (Acts 9:32-43).
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           The Nature of the Battle Singles do Face
         </Text>
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           PRIDE
         </Text>
         “But after Uzziah became powerful, his pride led to his downfall. He was
@@ -312,7 +310,7 @@ const Leader = () => {
         trying to lead”. It seems to more dreadful if not handled sensibly.
         Pride can be used in two opposite ways. It can be used both negatively
         and positively to mean two different things.
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           Positive Usage –
         </Text>
         a person can take pride in another person, maybe because of certain
@@ -323,7 +321,7 @@ const Leader = () => {
         you; I take great pride in you, I am greatly encouraged; in our troubles
         my joy knows no bounds” (2 Corinthians 7:4). This type of “pride” is
         good.
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           Negative Usage –
         </Text>
         the negative type of pride means boast, self-importance, self-esteem, to
@@ -348,7 +346,7 @@ const Leader = () => {
         his power to himself. Pride made him to neglect the Lord. As clearly
         indicated in verses sixteen to twenty-one above, the following are the
         consequences of pride in Uzziah’s life and ministry:
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           Pride led to his downfall:
         </Text>
         “pride goes before destruction, a haughty spirit before a fall” Proverbs
@@ -359,7 +357,7 @@ const Leader = () => {
         confronted him and said, ‘It is not right for you, Uzziah, to burn
         incense to the Lord. That is for the priests, the descendants of Aaron,
         who have been consecrated to burn incense (2 Chronicles 26: 16).
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           Pride led him to be unfaithful to the Lord God:
         </Text>
         “But after Uzziah became powerful, his pride led to his downfall. He was
@@ -369,7 +367,7 @@ const Leader = () => {
         and said, ‘It is not right for you, Uzziah, to burn incense to the Lord.
         That is for the priests, the descendants of Aaron, who have been
         consecrated to burn incense. (2 Chronicles 26: 16).
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           Pride led him to take up the priest’s responsibilities he ought not to
           take:
         </Text>
@@ -380,7 +378,7 @@ const Leader = () => {
         and said, ‘It is not right for you, Uzziah, to burn incense to the Lord.
         That is for the priests, the descendants of Aaron, who have been
         consecrated to burn incense (2 Chronicles 26: 16).
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           Pride led to his public disgrace:
         </Text>
         “Azariah the priest with eighty other outraged priests of the Lord
@@ -389,14 +387,14 @@ const Leader = () => {
         descendants of Aaron, who have been consecrated to burn incense. Leave
         the sanctuary, for you have been unfaithful; and you will not be
         honoured by the Lord God” ((2 Chronicles 26:17-18).
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           Pride led him to express unhealthy anger:{' '}
         </Text>
         Uzziah, who had a censer in his hand ready to burn incense, became
         angry. While he was raging at the priests in their presence before the
         incense altar in the Lord’s temple, leprosy broke out on his forehead (2
         Chronicles 26: 19).
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           Pride led him to become a leper:
         </Text>
         “When Azariah the chief priest and all the other priests looked at him,
@@ -420,7 +418,7 @@ const Leader = () => {
         too. Yoruba Baptist Hymn says, “fun mi niwa pele, okan tutu, ifarabale
         bi t’oluwa mi, irele ohun suuru ati opo iyonu, ninu ohun gbogbo ki njo
         Jesu”.
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           ISAIAH VERSUS UZZIAH
         </Text>
         As I was meditating on King Uzziah and what the Bible says, “in the year
@@ -448,7 +446,7 @@ const Leader = () => {
         leaders in “Kokonbilo” Village orchestrated the deliverances of their
         followers from spiritual darkness when certain secretes about the evil
         deeds of their late leaders began to unfold.
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           Likely Leadership Pitfalls
         </Text>
         • Pride: Many leaders allow their ‘Ps’ to ride on them. Pride means
@@ -479,7 +477,7 @@ const Leader = () => {
         <br></br>• Lack of Self Control:
         <br></br>• Not able to keep Personal Problem:
         <br></br>• Brushing Aside the Holy Spirit:
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           Avoiding of Leadership Pitfalls
         </Text>
         Avoiding leadership pitfalls is a continuous efforts. • Keep God at the
@@ -488,7 +486,7 @@ const Leader = () => {
         <br></br>• Be ready to Apologise
         <br></br>• Obey God’s Instructions
         <br></br>• Keep learning, etc
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           Conclusion
         </Text>
         People, position, pride, power and possession are five “ps” that make or
@@ -505,6 +503,7 @@ const Leader = () => {
         address the problem. The problem becomes the leader and the leader
         becomes the problem”
       </Text>
+      <ArticleExtras />
       <WhatsappChat />
       <Footer />
     </>

@@ -5,8 +5,8 @@ export default function Scroll() {
   const { pathname } = useLocation();
 
   useEffect(() => {
-    // Scroll to the top when the pathname changes
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    // Start each new page at the top
+    window.scrollTo({ top: 0, behavior: 'instant' });
   }, [pathname]);
 
   return null;

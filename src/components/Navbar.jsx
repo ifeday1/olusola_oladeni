@@ -1,135 +1,100 @@
 import React, { useState, useEffect } from "react";
-import { FaBars, FaTimes } from "react-icons/fa";
-import { animateScroll as scroll } from "react-scroll";
-import { Link, NavLink } from "react-router-dom";
-import "aos/dist/aos.css";
-import AOS from "aos";
+import { Link, NavLink, useLocation } from "react-router-dom";
+import { FiMenu, FiX } from "react-icons/fi";
+import { LogoMark } from "./Logo";
+import { navLinks } from "../utils/site";
 
-import Logo from "../assets/logo.svg";
-
+// Floating glass menu that sits over each page's opening photo.
 const Navbar = () => {
+	const [open, setOpen] = useState(false);
+	const { pathname } = useLocation();
 
-  useEffect(() => {
-    AOS.init();
-    AOS.refresh();
-  }, []);
+	useEffect(() => setOpen(false), [pathname]);
 
-  const [click, setClick] = useState(false);
-  const handleClick = () => setClick(!click);
+	// While the menu is open: lock page scroll, and let Escape close it
+	useEffect(() => {
+		if (!open) return undefined;
+		const onKey = (e) => e.key === "Escape" && setOpen(false);
+		document.body.style.overflow = "hidden";
+		window.addEventListener("keydown", onKey);
+		return () => {
+			document.body.style.overflow = "";
+			window.removeEventListener("keydown", onKey);
+		};
+	}, [open]);
 
+	return (
+		<>
+			<header className="fixed top-3 md:top-4 inset-x-0 z-[100] px-3 sm:px-6">
+				<nav
+					className="mx-auto max-w-[80rem] h-[4.25rem] pl-5 sm:pl-7 pr-2 flex items-center justify-between gap-4 rounded-full bg-black/75 backdrop-blur-xl border border-white/15"
+					aria-label="Main"
+				>
+					<Link to="/" className="flex items-center gap-3 no-underline text-white">
+						<LogoMark className="h-8 w-auto" />
+						<span className="font-display font-bold whitespace-nowrap lg:hidden xl:inline">Olusola Oladeni</span>
+					</Link>
 
+					<ul className="hidden lg:flex items-center gap-1 list-none m-0 p-0">
+						{navLinks.map((link) => (
+							<li key={link.path}>
+								<NavLink
+									to={link.path}
+									end={link.path === "/"}
+									className={({ isActive }) =>
+										`block px-4 py-2 font-normal no-underline border-b transition-colors ${
+											isActive ? "border-leaf text-leaf" : "border-transparent text-white hover:text-leaf"
+										}`
+									}
+								>
+									{link.name}
+								</NavLink>
+							</li>
+						))}
+					</ul>
 
+					<Link to="/contact" className="btn-leaf !hidden lg:!inline-flex !min-h-[3.1rem] !px-6">
+						Book a session
+					</Link>
+					<button
+						type="button"
+						className="lg:hidden w-[3.1rem] h-[3.1rem] rounded-full bg-leaf text-ink text-xl flex items-center justify-center"
+						onClick={() => setOpen(!open)}
+						aria-expanded={open}
+						aria-controls="mobile-menu"
+						aria-label={open ? "Close menu" : "Open menu"}
+					>
+						{open ? <FiX /> : <FiMenu />}
+					</button>
+				</nav>
+			</header>
 
-  const closeMenu = () => setClick(false);
-
-  const ScrollToTop = () => {
-    scroll.scrollToTop();
-  };
-
-
-  const navLinks = [
-    { name: "Home", path: "/" },
-    { name: "About", path: "/about" },
-    { name: "Books", path: "/books" },
-    { name: "Articles", path: "/articles" },
-    { name: "Feeds", path: "/feeds" },
-    { name: "Media", path: "/media" },
-    { name: "Contact", path: "/contact" },
-  ];
-
-  return (
-    <div className="fixed top-0 left-0 w-full h-16 md:h-20 bg-white shadow-md z-[9999] transition-all duration-300">
-      <nav className="flex justify-between items-center h-full px-4 md:px-8 lg:px-12 xl:px-20 max-w-7xl mx-auto">
-        {/* Logo */}
-        <Link to="/" className="flex items-center" onClick={ScrollToTop}>
-          <img 
-            src={Logo} 
-            alt="Logo" 
-            className="h-10 w-auto object-contain md:h-12 lg:h-14" 
-          />
-        </Link>
-
-        {/* Desktop Navigation */}
-        <ul className="hidden lg:flex list-none items-center gap-6 xl:gap-8 m-0 p-0">
-          {navLinks.map((link, index) => (
-            <li key={index} className="nav-item">
-              <NavLink
-                to={link.path}
-                spy={true}
-                smooth={true}
-                offset={-80}
-                duration={500}
-                onClick={closeMenu}
-                className={({ isActive }) =>
-                  `relative text-gray-700 no-underline py-2 font-medium text-xs uppercase cursor-pointer transition-colors duration-300 tracking-wider hover:text-green-600 ${
-                    isActive ? "text-green-600 font-semibold after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-full after:h-0.5 after:bg-green-600" : ""
-                  }`
-                }
-              >
-                {link.name}
-              </NavLink>
-            </li>
-          ))}
-        </ul>
-
-        {/* Desktop CTA Button */}
-        <div className="hidden lg:flex items-center">
-          <Link
-            to="/contact"
-            className="bg-green-600 text-white no-underline px-4 py-2 rounded-md font-medium text-xs tracking-wide transition-all duration-300 inline-block border-none cursor-pointer hover:bg-green-700 hover:shadow-md"
-          >
-            Book a Session
-          </Link>
-        </div>
-
-        {/* Mobile Hamburger */}
-        <div 
-          className="flex cursor-pointer p-2 lg:hidden" 
-          onClick={handleClick}
-        >
-          {click ? (
-            <FaTimes size={24} className="text-gray-800" />
-          ) : (
-            <FaBars size={24} className="text-gray-800" />
-          )}
-        </div>
-
-        {/* Mobile Menu */}
-        <ul className={`lg:hidden flex flex-col list-none fixed left-0 top-16 bg-white w-full h-screen justify-start pt-8 items-center transition-all duration-300 gap-6 shadow-xl z-[1000] ${click ? "translate-x-0" : "-translate-x-full"}`}>
-          {navLinks.map((link, index) => (
-            <li key={index} className="my-1">
-              <NavLink
-                to={link.path}
-                spy={true}
-                smooth={true}
-                offset={-80}
-                duration={500}
-                onClick={closeMenu}
-                className={({ isActive }) =>
-                  `text-lg px-6 py-2 no-underline text-gray-700 font-medium ${
-                    isActive ? "text-green-600 font-semibold" : ""
-                  }`
-                }
-              >
-                {link.name}
-              </NavLink>
-            </li>
-          ))}
-
-          <li className="mt-4">
-            <Link
-              to="/contact"
-              className="bg-green-600 text-white no-underline px-8 py-3 rounded-md font-medium text-base inline-block text-center"
-              onClick={closeMenu}
-            >
-              Book a Session
-            </Link>
-          </li>
-        </ul>
-      </nav>
-
-    </div>
-  );
+			{open && (
+				<div id="mobile-menu" className="lg:hidden fixed inset-0 z-[90] overflow-y-auto bg-night">
+					<div className="container-x min-h-full pt-28 pb-8 flex flex-col justify-between gap-8">
+						<ul className="list-none m-0 p-0">
+							{navLinks.map((link) => (
+								<li key={link.path} className="border-b border-white/15">
+									<NavLink
+										to={link.path}
+										end={link.path === "/"}
+										className={({ isActive }) =>
+											`display block py-3.5 text-[1.75rem] no-underline ${isActive ? "text-leaf" : "text-white"}`
+										}
+									>
+										{link.name}
+									</NavLink>
+								</li>
+							))}
+						</ul>
+						<Link to="/contact" className="btn-leaf w-full">
+							Book a session
+						</Link>
+					</div>
+				</div>
+			)}
+		</>
+	);
 };
 
 export default Navbar;

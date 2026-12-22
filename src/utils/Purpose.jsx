@@ -1,6 +1,7 @@
 import React from "react";
 import { Text } from "@chakra-ui/react";
 import Navbar from "../components/Navbar";
+import ArticleExtras from "../components/ArticleExtras";
 import WhatsappChat from "../components/Whatsapp/Index";
 import Footer from "../components/Footer/Footer";
 
@@ -8,11 +9,8 @@ const Purpose = () => {
   return (
     <>
       <Navbar />
-      <Text
-        margin={{ base: "20px", md: "200px" }}
-        pt={{ base: "90px", md: "0px" }}
-      >
-        <Text fontWeight="bold" fontSize="20px">
+      <Text as="article" className="article-prose">
+        <Text as="h1" className="article-title">
           PURPOSES OF HIS DIVINE POWER
         </Text>
         It is believed that the Apostle Peter wrote the books of First and
@@ -160,7 +158,8 @@ const Purpose = () => {
         given power. The power of God is not given to us for its sake but it is
         given to do His work. We should all arise, wake up and shake up the
         world through the work of missions and evangelism.
-        <WhatsappChat />
+        <ArticleExtras />
+      <WhatsappChat />
       </Text>
       <Footer />
     </>

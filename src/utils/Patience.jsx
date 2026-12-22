@@ -1,6 +1,7 @@
 import React from "react";
 import { Text } from "@chakra-ui/react";
 import Navbar from "../components/Navbar";
+import ArticleExtras from "../components/ArticleExtras";
 import WhatsappChat from "../components/Whatsapp/Index";
 import Footer from "../components/Footer/Footer";
 
@@ -8,14 +9,11 @@ const Patience = () => {
   return (
     <>
       <Navbar />
-      <Text
-        margin={{ base: "20px", md: "200px" }}
-        pt={{ base: "90px", md: "0px" }}
-      >
-        <Text fontWeight="bold" fontSize="20px">
+      <Text as="article" className="article-prose">
+        <Text as="h1" className="article-title">
           PATIENCE: A VIRTUE FOR SUSTAINING CHRISTIAN COURTSHIP
         </Text>
-        <Text fontWeight="bold" fontSize="15px">
+        <Text as="h2" className="article-h">
           Introduction
         </Text>
         Some courtships had broken up as a result of a lack of patience in one
@@ -26,7 +24,7 @@ const Patience = () => {
         this message will surely help singles in their courtship and future
         marriages. We are considering the topic “Patience: A Virtue for
         Sustaining Courtship Relationship”.
-        <Text fontWeight="bold" fontSize="15px">
+        <Text as="h2" className="article-h">
           Courtship Relationship
         </Text>
         Courtship describes the time when two people have a romantic
@@ -44,7 +42,7 @@ const Patience = () => {
         when people, neighbours, friends or church members see them together,
         they know that they are in a relationship. That is a courtship
         relationship.
-        <Text fontWeight="bold" fontSize="15px">
+        <Text as="h2" className="article-h">
           Types of Relationship
         </Text>
         • Friendship relationship <br></br>• Boyfriend/girl-friend relationship{" "}
@@ -58,7 +56,7 @@ const Patience = () => {
         because it will help them better in their marital relationship, which is
         their goal of entering into the courtship in the first instance.
         <br></br>
-        <Text fontWeight="bold" fontSize="15px">
+        <Text as="h2" className="article-h">
           Patience: A Virtue to be possessed
         </Text>
         According to the Oxford Advanced Learner’s Dictionary, patience is the
@@ -97,7 +95,7 @@ const Patience = () => {
         Experience: Impatience may teach one to be patient. The impatience of
         the Tortoise made it have a bar head. He poured hot porridge into its
         cap and covered its head with it. Hence, it's bar head.
-        <Text fontWeight="bold" fontSize="15px">
+        <Text as="h2" className="article-h">
           Benefits ofPatience in Courtship
         </Text>
         These benefits also explain the reasons for patience in a relationship.
@@ -131,7 +129,7 @@ const Patience = () => {
         through impatience. “Patience is bitter but its fruits are sweet”. Yes!
         It is not easy to be patient but a patient person enjoys the above
         benefits and many more.
-        <Text fontWeight="bold" fontSize="15px">
+        <Text as="h2" className="article-h">
           Conclusion
         </Text>
         Deducing on the above, it is clear that the place of patience in
@@ -144,6 +142,7 @@ const Patience = () => {
         your patience is tested; give the right answer – be patient. If you
         pass, you’ll enjoy the sweet fruits of patience.
       </Text>
+      <ArticleExtras />
       <WhatsappChat />
       <Footer />
     </>

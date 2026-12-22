@@ -1,6 +1,7 @@
 import React from 'react';
 import { Text } from '@chakra-ui/react';
 import Navbar from '../components/Navbar';
+import ArticleExtras from "../components/ArticleExtras";
 import WhatsappChat from '../components/Whatsapp/Index';
 import Footer from '../components/Footer/Footer';
 
@@ -8,14 +9,11 @@ const Triple = () => {
   return (
     <>
       <Navbar />
-      <Text
-        margin={{ base: '20px', md: '200px' }}
-        pt={{ base: '90px', md: '0px' }}
-      >
-        <Text fontWeight='bold' fontSize='20px'>
+      <Text as="article" className="article-prose">
+        <Text as="h1" className="article-title">
           THE TRIPLE INGREDIENTS FOR BUILDING
         </Text>
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           Introduction
         </Text>
         “Anyone who marries a wise person grows wise but he who marries a fool
@@ -31,7 +29,7 @@ const Triple = () => {
         house but with her own hands the foolish one tears hers down” (Proverbs
         14:1). Based on the above passages quoted, the triple ingredients for
         building a Christian home are:
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           Knowledge
         </Text>
         Every marriage partner needs knowledge. Knowledge describes the
@@ -58,7 +56,7 @@ const Triple = () => {
         their finances, pursue single goal, and be responsible and accountable
         to each other. These and many more will afford them the opportunity to
         fill their home and life with treasures.
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           Understanding
         </Text>
         I asked a young lady who was trusting God for who to marry years ago,
@@ -100,7 +98,7 @@ const Triple = () => {
         -25). The fact is, it is not possible to understand your spouse
         completely, use the little understanding you have about your spouse to
         establish your home.
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           Wisdom
         </Text>
         The general saying is that wisdom is the application of knowledge.
@@ -129,20 +127,20 @@ const Triple = () => {
         future and that of their children. I would say that there can be earthly
         and heavenly wisdom. The two wisdoms, but heavenly kingdom should be
         desired.
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           Attributes of heavenly Wisdom
         </Text>
         According to James 3:17, attributes of the wisdom that comes from above
         (God) are: 1. It is pure 2. It is peace-making 3. It is considerate 4.
         It is submissive 5. It is full of mercy and good deeds 6. It is
         impartial and sincere
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           Attributes of Earthly Wisdom
         </Text>
         As identified by the book of James 3: 13-16, attributes of earthly
         wisdom include the following: It harbours bitter envy  It harbours
         selfish ambition It is boastful It denies the truth
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           Conclusion
         </Text>
         Somebody said “knowledge is acquiring fact, understanding is analysing
@@ -168,6 +166,7 @@ const Triple = () => {
         difficult for such a spouse to build or co-build and nurture joyful
         family for God.
       </Text>
+      <ArticleExtras />
       <WhatsappChat />
       <Footer />
     </>

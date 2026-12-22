@@ -1,6 +1,7 @@
 import React from 'react';
 import { Text } from '@chakra-ui/react';
 import Navbar from '../components/Navbar';
+import ArticleExtras from "../components/ArticleExtras";
 import WhatsappChat from '../components/Whatsapp/Index';
 import Footer from '../components/Footer/Footer';
 
@@ -8,14 +9,11 @@ const Worth = () => {
   return (
     <>
       <Navbar />
-      <Text
-        margin={{ base: '20px', md: '200px' }}
-        pt={{ base: '90px', md: '0px' }}
-      >
-        <Text fontWeight='bold' fontSize='20px'>
+      <Text as="article" className="article-prose">
+        <Text as="h1" className="article-title">
           SINGLE OF WORTH
         </Text>
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           Introduction
         </Text>
         A song says “worthy, you are worthy, king of kings, Lord of lords, I
@@ -33,10 +31,10 @@ const Worth = () => {
         of a gentle and quiet spirit, which is of great worth in God’s sight.
         For this is the way the Holy women of the past used to adorn
         themselves…”
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           Understanding the Key words
         </Text>
-        <Text fontWeight='bold' fontStyle='italics' fontSize='15px'>
+        <Text as="h3" className="article-h3">
           Worth
         </Text>
         Synonyms to the word “worth” are value and deserving. Worth explains
@@ -44,7 +42,7 @@ const Worth = () => {
         means “of no value”. Something or somebody can worth something
         important, good or enjoyable enough to make something or somebody feels
         satisfied.
-        <Text fontWeight='bold' fontStyle='italics' fontSize='15px'>
+        <Text as="h3" className="article-h3">
           Single
         </Text>
         This refers to a young adult who is not married. A lady who is not
@@ -58,10 +56,10 @@ const Worth = () => {
         just anything but for something of worth. Every single of worth deserves
         something or somebody of worth. If you are not a single of worth, you
         are not worthy to have one. Single of worth is like a precious stone.
-        <Text fontWeight='bold' fontSize='18px'>
+        <Text as="h2" className="article-h">
           Four Vs. That Unveil Attributes of a Single of Worth
         </Text>
-        <Text fontWeight='bold' fontStyle='italics' fontSize='15px'>
+        <Text as="h3" className="article-h3">
           - Virginity:
         </Text>
         “Before he had finished – praying, Rebekah came out with her jar on her
@@ -89,7 +87,7 @@ const Worth = () => {
         singles and Nigeria’s over used singles. Their conditions determine
         their worth. We thank God for His mercy over the lives of brand new
         singles.
-        <Text fontWeight='bold' fontStyle='italics' fontSize='15px'>
+        <Text as="h3" className="article-h3">
           - Virtues:
         </Text>
         The word “virtue” means “any good quality or characteristics. It also
@@ -108,7 +106,7 @@ const Worth = () => {
         possess virtues is of noble character. He or she is worth far more than
         rubies (Proverbs 31:10). The person whose life lack good character or
         virtues is worthless.
-        <Text fontWeight='bold' fontStyle='italics' fontSize='15px'>
+        <Text as="h3" className="article-h3">
           - Visionary:
         </Text>
         The word “visionary” describes an ability to think about or plan the
@@ -129,7 +127,7 @@ const Worth = () => {
         his or her life becomes difficult if not impossible. Will you like to
         marry somebody who is visionless, walking around aimlessly, existing but
         pursuing nothing?
-        <Text fontWeight='bold' fontStyle='italics' fontSize='15px'>
+        <Text as="h3" className="article-h3">
           - Victory:
         </Text>
         This refers to an act of being successful in a same, an election, a war,
@@ -142,7 +140,7 @@ const Worth = () => {
         people celebrate a victor not a vanquish. When one wins a battle; it
         boosts the worth of the person. Moreover, using “Worth” as an acronym;
         it reveals more attributes of a single of worth thus.
-        <Text fontWeight='bold' fontStyle='italics' fontSize='15px'>
+        <Text as="h3" className="article-h3">
           - Wisdom:
         </Text>
         this refers to the quality of being wise. To be wise is to show good
@@ -153,7 +151,7 @@ const Worth = () => {
         4:7). God gave Solomon wisdom (1King 4:29). King Solomon was able to
         make right decision, right judgment and hence became greatly rich.
         Single of worth is known for his or her wisdom.
-        <Text fontWeight='bold' fontStyle='italics' fontSize='15px'>
+        <Text as="h3" className="article-h3">
           - Obedience:
         </Text>
         The word “obedience” describes an act of obeying rules and regulations.
@@ -161,7 +159,7 @@ const Worth = () => {
         Christian courtship. Christians especially, singles should follow such
         principles. Obedience to the commands of God boost the worth of
         devotees.
-        <Text fontWeight='bold' fontStyle='italics' fontSize='15px'>
+        <Text as="h3" className="article-h3">
           - Reliable:
         </Text>
         This refers to something or somebody that is likely to be correct or
@@ -169,7 +167,7 @@ const Worth = () => {
         and that can be dependable. If you are not reliable, you are not
         dependable. Anyone who is not reliable will have problem in the choice
         of marriage partner and future marriage.
-        <Text fontWeight='bold' fontStyle='italics' fontSize='15px'>
+        <Text as="h3" className="article-h3">
           - Transparent:
         </Text>
         The word “transparency” means “the quality of something such as a
@@ -177,14 +175,14 @@ const Worth = () => {
         transparent is to life in such a way that close associates understand
         the person. A transparent single does not live a double standard or
         deceptive life. He opens up and is trustworthy.
-        <Text fontWeight='bold' fontStyle='italics' fontSize='15px'>
+        <Text as="h3" className="article-h3">
           - Honourable:
         </Text>
         To be honourable is to deserve respect and admiration. Allowing somebody
         to keep their good name and respect of others. Those who honour marriage
         and keep marriage bed pure are honourable. They deserve respect and
         should be respected.
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           God and the Single of Worth
         </Text>
         - A single of worth is valued by God <br></br>- A single of worth is
@@ -193,7 +191,7 @@ const Worth = () => {
         protected by God.<br></br>- A single of worth guided by God.<br></br>- A
         single of worth is inspired by God.<br></br>- A single of worth is
         lifted by God.<br></br>- A single of worth is promoted by God.<br></br>
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           Conclusion
         </Text>
         As a single sister or brother, know that if you don’t value yourself,
@@ -205,6 +203,7 @@ const Worth = () => {
         the issue of being a single of worth deals with character quality in a
         person’s life. May you remain a single of worth.
       </Text>
+      <ArticleExtras />
       <WhatsappChat />
       <Footer />
     </>

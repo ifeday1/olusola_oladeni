@@ -1,6 +1,7 @@
 import React from 'react';
 import { Text } from '@chakra-ui/react';
 import Navbar from '../components/Navbar';
+import ArticleExtras from "../components/ArticleExtras";
 import WhatsappChat from '../components/Whatsapp/Index';
 import Footer from '../components/Footer/Footer';
 
@@ -8,14 +9,11 @@ const Blessed = () => {
   return (
     <>
       <Navbar />
-      <Text
-        margin={{ base: '20px', md: '200px' }}
-        pt={{ base: '90px', md: '0px' }}
-      >
-        <Text fontWeight='bold' fontSize='20px'>
+      <Text as="article" className="article-prose">
+        <Text as="h1" className="article-title">
           A BLESSED HOME
         </Text>
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           Introduction
         </Text>
         Marriage was created by God for the purpose of solving problem:
@@ -39,7 +37,7 @@ const Blessed = () => {
         the fish of the sea and the birds of the air and over every living
         creature that moves on the ground… and they will be yours for food
         (Genesis 1:27-29).
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           Formation, Deformation and Transformation
         </Text>
         No home is blessed without a man and a woman who have been blessed
@@ -61,7 +59,7 @@ const Blessed = () => {
         (John 2:1-11). Like I said our focuses is to call the attention of
         couples to what they should do in order to retain the blessings of God
         in their homes.
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           Sustaining God’s Blessings in Your Home
         </Text>
         It is very important to call the attentions of the contemporary couples
@@ -73,7 +71,7 @@ const Blessed = () => {
         <br></br> -Sexual Enjoyment In addition to the above, you need “HOME’ in
         order to have a blessed home. In the context of this paper, HOME is used
         as an acronym thus:
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           H - Honesty:
         </Text>
         This refers to the quality of being honest. To be honest is to be
@@ -86,13 +84,13 @@ const Blessed = () => {
         your marriage covenant (Malachi 2:13-14). “The story of a group of women
         who went to God for permission to divide the pain of child birth and
         pregnancy.”
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           O - Obedience:
         </Text>
         This refers to an act of obeying or follow an instruction giving by God
         or somebody. The disobedience of Adam and Eve brought curses and
         attached punishment to the word.
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           M - Meekness:
         </Text>
         This describes the act of being quiet, gentle and always ready to do
@@ -101,33 +99,33 @@ const Blessed = () => {
         partner. Blessed are the meek for they shall inherit the earth (Mathew
         5:1-12). When two meek persons come together in marriage, they will
         possess greater wealth.
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           E - Endurance:
         </Text>
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           B - Benevolent home{' '}
         </Text>
         Here, the word “blessed” is used as an acronym in order to bring out the
         message therein. It takes a blessed spouse to have a blessed home. : A
         benevolent home is the kind, helpful and generous home
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           L - Liberated home:
         </Text>
         A home that is free from the restrictions of traditional ideas about
         social and sexual behavior
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           E - Edifying home
         </Text>
         : A home where the minds and character of the couple and their children
         are being improved and sanctified. A Christian home should be character
         formation center.
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           S - Serving home:
         </Text>
         A home where the couples are willfully serving the Lord. They see
         themselves as God’s servants and are living as such; equally leading
         their children in the same direction.
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           S - Sacrificing home:
         </Text>
         a home where couples are willing to give up something important or
@@ -136,7 +134,7 @@ const Blessed = () => {
         Isaac (Gen22:1-19), Hannah gave Samuel to God (1Samuel 1:21-28). I
         strongly believe that “the true test of love is genuine giving to God
         and humanity”.
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           E - Encouraging home:
         </Text>
         Is a home where lovers support, hope and courage each other, including
@@ -145,14 +143,14 @@ const Blessed = () => {
         imagine what situation will be like in the future, especially a
         situation they intend to work towards saving for the raining day to
         secure a better financial breakthrough for and in the future.
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           D - Devoted home:
         </Text>
         a home where husband and wife, together with their children have great
         love for the sovereign God – the lam that lam, they have decided to be
         loyal to God in studying His word, praying to Him by His word and
         evangelizing by His Power.
-        <Text fontWeight='bold' fontSize='15px'>
+        <Text as="h2" className="article-h">
           Conclusion
         </Text>
         It is only a benevolent, liberated, edifying, serving, sacrificing,
@@ -168,6 +166,7 @@ const Blessed = () => {
         Bless my home o Lord! Bless my home o Lord! May your home remain a
         blessed home forever.
       </Text>
+      <ArticleExtras />
       <WhatsappChat />
       <Footer />
     </>

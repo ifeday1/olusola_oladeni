@@ -1,6 +1,7 @@
 import React from "react";
 import {  Text } from "@chakra-ui/react";
 import Navbar from "../components/Navbar";
+import ArticleExtras from "../components/ArticleExtras";
 import WhatsappChat from "../components/Whatsapp/Index";
 import Footer from "../components/Footer/Footer";
 
@@ -8,11 +9,8 @@ const Presence = () => {
   return (
     <>
       <Navbar />
-      <Text
-        margin={{ base: "20px", md: "200px" }}
-        pt={{ base: "90px", md: "0px" }}
-      >
-        <Text fontWeight="bold" fontSize="20px">
+      <Text as="article" className="article-prose">
+        <Text as="h1" className="article-title">
           THE PRESENCE THAT MAKES THE DIFFERENCE IN A CHRISTIAN MARRIAGE (JOHN
           02:1 -11)
         </Text>
@@ -161,6 +159,7 @@ const Presence = () => {
         forever be grateful for the difference you will experience in your
         marriage.
       </Text>
+      <ArticleExtras />
       <WhatsappChat />
       <Footer />
     </>

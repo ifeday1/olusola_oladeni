@@ -1,6 +1,6 @@
 import Patience from '../assets/patience.webp';
 import Purpose from '../assets/purpose.jpg';
-import Presence from '../assets/presence.jpg';
+import Presence from '../assets/web/presence.webp';
 import Leading from '../assets/Leading.webp';
 import Winning from '../assets/leader.jpg';
 import Blessed from '../assets/Marriage.webp';

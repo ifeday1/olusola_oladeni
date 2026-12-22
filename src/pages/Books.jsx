@@ -7,7 +7,7 @@ import SectionHead from "../components/SectionHead";
 import CallToAction from "../components/CallToAction";
 import { LibraryTabs } from "../components/PillTabs";
 import HeroImage from "../assets/web/production.webp";
-import cardData from "../utils/CardData";
+import { useBooks } from "../utils/content";
 import { titleCase } from "../utils/format";
 import { AMAZON_AUTHOR } from "../utils/site";
 import { SearchPill, CategoryChips, NoResults } from "../components/FilterBar";
@@ -30,12 +30,13 @@ const getCategory = (item) => {
 };
 
 const Books = () => {
+	const books = useBooks();
 	const [searchQuery, setSearchQuery] = useState("");
 	const [activeCategory, setActiveCategory] = useState("All");
 
 	// Filter books based on search and category
 	const filteredBooks = useMemo(() => {
-		return cardData.filter((item) => {
+		return books.filter((item) => {
 			const matchesSearch = item.description
 				.toLowerCase()
 				.includes(searchQuery.toLowerCase());
@@ -44,7 +45,7 @@ const Books = () => {
 				getCategory(item) === activeCategory;
 			return matchesSearch && matchesCategory;
 		});
-	}, [searchQuery, activeCategory]);
+	}, [books, searchQuery, activeCategory]);
 
 	const reset = () => {
 		setSearchQuery("");
@@ -59,7 +60,7 @@ const Books = () => {
 					image={HeroImage}
 					position="50% 60%"
 					title={<>Books for marriage, <span className="text-leaf">leadership and life</span></>}
-					intro={`${cardData.length} titles to strengthen your marriage, your leadership and your walk with God.`}
+					intro={`${books.length} titles to strengthen your marriage, your leadership and your walk with God.`}
 				>
 					<LibraryTabs />
 				</PhotoHero>
@@ -94,7 +95,7 @@ const Books = () => {
 										<div className="p-4 sm:p-6 flex flex-col flex-1">
 											<h3 className="display display-sm">{titleCase(item.description)}</h3>
 											<p className="mt-2 mb-5 text-muted">
-												{getCategory(item)}, {item.price}
+												{[getCategory(item), item.price].filter(Boolean).join(", ")}
 											</p>
 											<div className="mt-auto pt-4 border-t border-white/20 flex flex-wrap justify-between gap-x-4 gap-y-2 font-normal">
 												<a href={item.link.trim()} target="_blank" rel="noopener noreferrer" className="text-leaf no-underline hover:text-white">

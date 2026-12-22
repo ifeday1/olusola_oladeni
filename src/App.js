@@ -1,10 +1,11 @@
-import React from "react";
+import React, { lazy, Suspense } from "react";
 import { MotionConfig } from "framer-motion";
-import { Route, Routes } from "react-router-dom";
+import { Navigate, Route, Routes } from "react-router-dom";
 import Home from "./pages/Home";
 import About from "./pages/About";
 import Book from "./pages/Books";
 import Articles from "./pages/Articles";
+import ArticlePage from "./pages/ArticlePage";
 import Media from "./pages/Media";
 import Contact from "./pages/Contact";
 import Feeds from "./pages/Feeds";
@@ -22,6 +23,14 @@ import Blessed from "./utils/Blessed";
 import Intro from "./components/Intro";
 import Scroll from "./components/Scroll";
 
+// Admin pages load separately, so visitors never download them
+const AdminLayout = lazy(() => import("./components/AdminLayout"));
+const AdminLogin = lazy(() => import("./pages/AdminLogin"));
+const AdminDashboard = lazy(() => import("./pages/AdminDashboard"));
+const AdminArticles = lazy(() => import("./pages/AdminArticles"));
+const AdminBooks = lazy(() => import("./pages/AdminBooks"));
+const AdminMedia = lazy(() => import("./pages/AdminMedia"));
+
 function App() {
   return (
     <MotionConfig reducedMotion="user">
@@ -32,6 +41,7 @@ function App() {
         <Route path="/about" element={<About />} />
         <Route path="/books" element={<Book />} />
         <Route path="/articles" element={<Articles />} />
+        <Route path="/articles/:id" element={<ArticlePage />} />
         <Route path="/media" element={<Media />} />
         <Route path="/contact" element={<Contact />} />
         <Route path="/feeds" element={<Feeds />} />
@@ -47,6 +57,15 @@ function App() {
         <Route path="/leader" element={<Leader />} />
         <Route path="/blessed" element={<Blessed />} />
         <Route path="/winning" element={<Winning />} />
+
+        <Route path="/admin" element={<Suspense fallback={null}><AdminLayout /></Suspense>}>
+          <Route index element={<Navigate to="/admin/dashboard" replace />} />
+          <Route path="login" element={<AdminLogin />} />
+          <Route path="dashboard" element={<AdminDashboard />} />
+          <Route path="articles" element={<AdminArticles />} />
+          <Route path="books" element={<AdminBooks />} />
+          <Route path="media" element={<AdminMedia />} />
+        </Route>
         <Route path="*" element={<NotFound />} />
       </Routes>
     </MotionConfig>

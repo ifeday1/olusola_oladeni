@@ -16,7 +16,7 @@ const alreadySeen = () => {
 // Plays once per visit, and is skipped for people who prefer less motion.
 const Intro = () => {
 	const reduced = useReducedMotion();
-	const [show, setShow] = useState(() => !alreadySeen());
+	const [show, setShow] = useState(() => !alreadySeen() && !window.location.pathname.startsWith("/admin"));
 
 	useEffect(() => {
 		if (!show) return undefined;

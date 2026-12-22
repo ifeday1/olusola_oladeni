@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { motion, useScroll } from "framer-motion";
 import { FaFacebookF, FaTwitter, FaWhatsapp, FaLink, FaCheck } from "react-icons/fa";
-import CardDataArticles from "../utils/CardDataArticles";
+import { useArticles } from "../utils/content";
 import { FiArrowRight } from "react-icons/fi";
 import SectionHead from "./SectionHead";
 import ArticleCard from "./ArticleCard";
@@ -11,10 +11,11 @@ import ArticleCard from "./ArticleCard";
 // three more articles to read.
 const ArticleExtras = () => {
 	const { pathname } = useLocation();
+	const articles = useArticles();
 	const { scrollYProgress } = useScroll();
 	const [copied, setCopied] = useState(false);
 
-	const more = CardDataArticles.filter((a) => a.link !== pathname).slice(0, 3);
+	const more = articles.filter((a) => a.link !== pathname).slice(0, 3);
 	const share = (base) => window.open(base + encodeURIComponent(window.location.href), "_blank", "noopener");
 
 	const copy = async () => {

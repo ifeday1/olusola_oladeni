@@ -91,6 +91,14 @@
   .article-prose .article-h3 { @apply font-medium text-xl leading-snug text-leaf mt-10 mb-3; }
 }
 
+/* Admin pages use plain dark-on-light Chakra styling */
+body.admin {
+  background: #F7FAFC;
+  color: #1A202C;
+  color-scheme: light;
+  font-weight: 400;
+}
+
 /* Logo rings draw themselves in once visible */
 .mark-draw path {
   stroke-dasharray: 1 1.2;

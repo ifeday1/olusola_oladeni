@@ -10,8 +10,7 @@ import CallToAction from "../components/CallToAction";
 import Footer from "../components/Footer/Footer";
 import WhatsappChat from "../components/Whatsapp/Index";
 import ImageCarousel from "../utils/ImageCarousel";
-import cardData from "../utils/CardData";
-import messages from "../utils/messages.json";
+import { useBooks, useMessages } from "../utils/content";
 import { titleCase } from "../utils/format";
 
 import Stage from "../assets/web/pulpit-stage.webp";
@@ -51,8 +50,7 @@ const highlights = [
 	},
 ];
 
-const stats = [
-	[cardData.length, "Books written"],
+const otherStats = [
 	[10, "In-depth articles"],
 	[4, "Areas of ministry"],
 	[3, "Callings, one mission"],
@@ -129,7 +127,8 @@ const Highlights = () => {
 };
 
 const BookShowcase = () => {
-	const books = cardData.slice(0, 4);
+	const allBooks = useBooks();
+	const books = allBooks.slice(0, 4);
 	const [i, setI] = useState(1);
 	const book = books[i];
 
@@ -145,14 +144,14 @@ const BookShowcase = () => {
 					<div aria-live="polite">
 						<h2 className="display display-lg">{book.description}</h2>
 						<p className="body-lg mt-4 max-w-xl">
-							One of {cardData.length} books by Dr. Oladeni on marriage,
+							One of {allBooks.length} books by Dr. Oladeni on marriage,
 							leadership and life. Read it on Kindle, or preview a
 							teaching first.
 						</p>
 					</div>
 					<div className="mt-8 flex flex-wrap gap-3">
 						<a href={book.link.trim()} target="_blank" rel="noopener noreferrer" className="btn-ink">
-							Buy on Amazon, {book.price}
+							{["Buy on Amazon", book.price].filter(Boolean).join(", ")}
 						</a>
 						<Link to="/books" className="btn border border-ink text-ink hover:bg-leaf">
 							Explore all books
@@ -168,6 +167,9 @@ const BookShowcase = () => {
 };
 
 const Home = () => {
+	const messages = useMessages();
+	const stats = [[useBooks().length, "Books written"], ...otherStats];
+
 	return (
 		<VideoPlayerProvider>
 			<Navbar />

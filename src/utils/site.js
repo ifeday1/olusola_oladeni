@@ -6,13 +6,16 @@ export const PHONE = "+234 803 4498 307";
 export const PHONE_HREF = "tel:+2348034498307";
 export const WHATSAPP = "https://wa.me/2348034498307";
 export const YOUTUBE = "https://www.youtube.com/@OlusolaOladeni";
-export const INSTAGRAM = "https://instagram.com/olusola_oladeni";
+export const INSTAGRAM = "https://www.instagram.com/olusolaoladeni/";
+export const FACEBOOK = "https://web.facebook.com/ola.oladeni";
+export const TWITTER = "https://x.com/oladenisola";
+export const LINKEDIN = "https://www.linkedin.com/in/olusola-oladeni-ph-d-3b079183/";
 export const AMAZON_AUTHOR = "https://www.amazon.com/olusola-oladeni/e/B09KMXGB6S";
 
 export const socials = [
-	{ label: "Facebook", href: "https://web.facebook.com/olusolaoladeniministries", icon: FaFacebookF },
+	{ label: "Facebook", href: FACEBOOK, icon: FaFacebookF },
 	{ label: "Instagram", href: INSTAGRAM, icon: FaInstagram },
-	{ label: "Twitter", href: "https://twitter.com/olusola_oladeni", icon: FaTwitter },
+	{ label: "Twitter", href: TWITTER, icon: FaTwitter },
 	{ label: "YouTube", href: YOUTUBE, icon: FaYoutube },
 ];
 

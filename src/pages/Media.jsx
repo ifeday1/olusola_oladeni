@@ -9,7 +9,7 @@ import SectionHead from "../components/SectionHead";
 import CallToAction from "../components/CallToAction";
 import { LibraryTabs } from "../components/PillTabs";
 import { VideoCard, VideoPlayerProvider } from "../components/VideoPlayer";
-import messages from "../utils/messages.json";
+import { useMessages } from "../utils/content";
 import { YOUTUBE } from "../utils/site";
 
 import Red from "../assets/web/pulpit-red.webp";
@@ -25,10 +25,11 @@ const moments = [
 	{ src: Blue, alt: "Dr. Oladeni ministering in a clerical collar" },
 ];
 
-const { videos, shorts } = messages;
-const [latest, ...rest] = videos;
+const Media = () => {
+	const { videos, shorts, images, audio } = useMessages();
+	const [latest, ...rest] = videos;
 
-const Media = () => (
+	return (
 	<VideoPlayerProvider>
 		<Navbar />
 		<main>
@@ -57,6 +58,22 @@ const Media = () => (
 				</div>
 			</section>
 
+			{audio.length > 0 && (
+				<section className="pb-20 md:pb-28">
+					<div className="container-x">
+						<SectionHead title="Audio" accent="messages" />
+						<div className="grid md:grid-cols-2 gap-5">
+							{audio.map((a) => (
+								<div key={a.src} className="card p-6">
+									<h3 className="display display-sm mb-4">{a.title}</h3>
+									<audio controls preload="none" src={a.src} className="w-full" />
+								</div>
+							))}
+						</div>
+					</div>
+				</section>
+			)}
+
 			<section className="section bg-surface">
 				<div className="container-x">
 					<SectionHead title="Short" accent="words" intro="A minute of counsel for husbands, wives and singles.">
@@ -76,7 +93,7 @@ const Media = () => (
 				<div className="container-x">
 					<SectionHead title="From the" accent="pulpit" intro="Teaching, preaching and ministering across churches, conferences and programmes." />
 					<div className="grid sm:grid-cols-2 gap-5">
-						{moments.map((m) => (
+						{[...images, ...moments].map((m) => (
 							<img key={m.src} src={m.src} alt={m.alt} loading="lazy" className="w-full aspect-[3/2] object-cover object-[50%_20%] rounded-2xl" />
 						))}
 					</div>
@@ -97,6 +114,7 @@ const Media = () => (
 		<WhatsappChat />
 		<Footer />
 	</VideoPlayerProvider>
-);
+	);
+};
 
 export default Media;

@@ -205,7 +205,7 @@ const Contact = () => {
 							</div>
 							<div>
 								<label htmlFor="message" className="field-label">Message</label>
-								<textarea id="message" name="message" value={formData.message} onChange={handleChange} required rows={6} className="field resize-y" />
+								<textarea minLength={10} id="message" name="message" value={formData.message} onChange={handleChange} required rows={6} className="field resize-y" />
 							</div>
 							<button type="submit" disabled={isSubmitting} className="btn-leaf w-full">
 								{isSubmitting ? "Sending…" : "Send message"}

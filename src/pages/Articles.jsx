@@ -9,18 +9,19 @@ import { LibraryTabs } from "../components/PillTabs";
 import HeroImage from "../assets/web/pulpit-white.webp";
 import ArticleCard from "../components/ArticleCard";
 import { SearchPill, CategoryChips, NoResults } from "../components/FilterBar";
-import CardDataArticles from "../utils/CardDataArticles";
+import { useArticles } from "../utils/content";
 
 const categories = ["All", "Marriage", "Courtship", "Leadership", "Purpose", "Christian Living"];
 
 const Articles = () => {
+	const allArticles = useArticles();
 	const [searchQuery, setSearchQuery] = useState("");
 	const [activeCategory, setActiveCategory] = useState("All");
 	const [sortBy, setSortBy] = useState("recent");
 
 	// Sort articles based on selection
 	const sortedArticles = useMemo(() => {
-		const articles = [...CardDataArticles];
+		const articles = [...allArticles];
 		switch (sortBy) {
 			case "popular":
 				return articles.sort((a, b) => b.views - a.views);
@@ -30,7 +31,7 @@ const Articles = () => {
 			default:
 				return articles.sort((a, b) => new Date(b.date) - new Date(a.date));
 		}
-	}, [sortBy]);
+	}, [allArticles, sortBy]);
 
 	// Filter articles based on search and category
 	const filteredArticles = useMemo(() => {

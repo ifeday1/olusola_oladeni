@@ -7,24 +7,24 @@ import CallToAction from "../components/CallToAction";
 import HeroImage from "../assets/web/pulpit-stripe.webp";
 import WhatsappChat from "../components/Whatsapp/Index";
 import { posts } from "../utils/posts";
-import { INSTAGRAM, YOUTUBE } from "../utils/site";
+import { FACEBOOK, INSTAGRAM, LINKEDIN, TWITTER, YOUTUBE } from "../utils/site";
 import { FaFacebookF, FaTwitter, FaInstagram, FaYoutube, FaLinkedinIn } from "react-icons/fa";
 
 const platforms = [
 	{
 		name: "Facebook",
-		handle: "@olusolaoladeniministries",
+		handle: "ola.oladeni",
 		blurb: "Updates, inspirational posts and conversation with the community.",
-		action: "Follow the page",
-		href: "https://web.facebook.com/olusolaoladeniministries",
+		action: "Follow",
+		href: FACEBOOK,
 		icon: FaFacebookF,
 	},
 	{
 		name: "Instagram",
-		handle: "@olusola_oladeni",
+		handle: "@olusolaoladeni",
 		blurb: "Daily posts, stories and moments from ministry life.",
 		action: "Follow",
-		href: "https://instagram.com/olusola_oladeni",
+		href: INSTAGRAM,
 		icon: FaInstagram,
 	},
 	{
@@ -37,10 +37,10 @@ const platforms = [
 	},
 	{
 		name: "Twitter / X",
-		handle: "@olusola_oladeni",
+		handle: "@oladenisola",
 		blurb: "Short words of encouragement and quick updates.",
 		action: "Follow",
-		href: "https://twitter.com/olusola_oladeni",
+		href: TWITTER,
 		icon: FaTwitter,
 	},
 	{
@@ -48,7 +48,7 @@ const platforms = [
 		handle: "Olusola Oladeni",
 		blurb: "Leadership, counselling and professional work.",
 		action: "Connect",
-		href: "https://linkedin.com/in/olusola-oladeni",
+		href: LINKEDIN,
 		icon: FaLinkedinIn,
 	},
 ];
